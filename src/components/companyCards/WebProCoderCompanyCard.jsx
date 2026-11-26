@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 
-export default function WebProCoderCompanyCards() {
+export default function WebProCoderCompanyCard() {
   const [isExpanded, setIsExpanded] = useState(false);
   const [delayedExpanded, setDelayedExpanded] = useState(false);
   const [isButtonDisabled, setIsButtonDisabled] = useState(false);

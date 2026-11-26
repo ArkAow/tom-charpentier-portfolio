@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function CurrentCompanyCards({companyName}) {
+export default function CurrentCompanyCard({companyName}) {
 
     return (
         <>

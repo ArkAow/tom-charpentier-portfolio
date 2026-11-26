@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function LookingForCompanyCards({weekLenght, startingDate, endingDate}) {
+export default function LookingForCompanyCard({weekLenght, startingDate, endingDate}) {
 
     return (
         <>
