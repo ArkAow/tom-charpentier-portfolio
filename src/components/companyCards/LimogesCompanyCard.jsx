@@ -41,20 +41,15 @@ export default function LimogesCompanyCard() {
       <button
         ref={buttonRef}
         className={`min-w-40 w-1/2 group relative h-24 rounded-lg border-2 border-primary bg-tertiary
-          overflow-hidden transition-grow duration-300 hover:border-[rgba(249,249,249,0.7)]
-          ${isExpanded ? "grow sm:h-60" : ""}`}
+          overflow-hidden transition-grow duration-300 hover:border-[rgba(249,249,249,0.7)] 
+          ${isExpanded ? "grow sm:h-60" : "hover:bg-[#b60017]"}`}
         onClick={handleToggleExpand}
         disabled={isButtonDisabled}>
+
         <img
           className="absolute left-9 sm:left-11 top-1/2 -translate-y-1/2 w-16 h-16 z-10 object-contain ease-in-out"
           src="logos/iut.svg"
           alt="logo"/>
-
-        <img
-          className={`absolute inset-0 w-full h-full opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100 z-0 object-cover
-            ${isExpanded ? "opacity-100" : ""}`}
-          src="res/iut-bg.png"
-          alt="background"/>
 
         <div
           className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-white text-sm font-medium mx-5
@@ -63,7 +58,7 @@ export default function LimogesCompanyCard() {
             During my studies, I worked on various group projects, known as SAEs
             (Situations d'Apprentissage Évaluées), which were an integral part
             of my school curriculum.
-            <br />
+            <br/>
             Among all the SAEs I participated in, the most significant was a
             development project in my third year. I am currently working on a
             course scheduling project for my IUT, where my primary
@@ -79,7 +74,7 @@ export default function LimogesCompanyCard() {
           </p>
           <a
             href="https://www.iut.unilim.fr/"
-            className="text-red-950 underline inline-block">
+            className="underline inline-block">
             iut.unilim.fr
           </a>
         </div>

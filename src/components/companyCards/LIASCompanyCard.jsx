@@ -42,7 +42,7 @@ export default function LIASCompanyCard() {
         ref={buttonRef}
         className={`min-w-40 w-1/2 group relative h-24 rounded-lg border-2 border-primary bg-tertiary
           overflow-hidden transition-grow duration-300 hover:border-[rgba(249,249,249,0.7)]
-          ${isExpanded ? "grow sm:h-60 bg-white" : ""}`}
+          ${isExpanded ? "grow sm:h-60" : ""}`}
         onClick={handleToggleExpand}
         disabled={isButtonDisabled}>
         <img
@@ -57,11 +57,11 @@ export default function LIASCompanyCard() {
           alt="background"/>
 
         <div
-          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-black text-sm font-medium mx-5
+          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-white text-sm font-medium mx-5
             ${delayedExpanded ? "duration-500 sm:opacity-100" : "duration-0 absolute opacity-0"}`}>
           <p className="text-justify w-[85%]">
             At the end of my third year of engineering studies, I completed an
-            internship at the LIAS laboratory of ISAE-ENSMA.
+            12-week internship at the LIAS laboratory of ISAE-ENSMA.
 
             The Laboratory of Computer Science and Automation for Systems
             (LIAS) is a research laboratory affiliated with the University of

@@ -42,7 +42,7 @@ export default function BiotonixCompanyCard() {
         ref={buttonRef}
         className={`min-w-40 w-1/2 group relative h-24 rounded-lg border-2 border-primary bg-tertiary
           overflow-hidden transition-grow duration-300 hover:border-[rgba(249,249,249,0.7)]
-          ${isExpanded ? "grow sm:h-60" : ""}`}
+          ${isExpanded ? "grow sm:h-60" : "hover:bg-white"}`}
         onClick={handleToggleExpand}
         disabled={isButtonDisabled}>
         
@@ -51,14 +51,8 @@ export default function BiotonixCompanyCard() {
           src="logos/biotonix.png"
           alt="logo"/>
 
-        <img
-          className={`absolute inset-0 w-full h-full opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100 z-0 object-cover
-            ${isExpanded ? "opacity-100" : ""}`}
-          src="res/biotonix-bg.png"
-          alt="background"/>
-
         <div
-          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-black text-sm font-medium mx-5
+          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-white text-sm font-medium mx-5
             ${delayedExpanded ? "duration-500 sm:opacity-100" : "duration-0 absolute opacity-0"}`}>
           <p className="text-justify w-[85%]">
             During my second year in computer science, I had the opportunity to intern in Canada, thanks to a partnership between my IUT and the CEGEP of Trois-Rivières, near Montreal.

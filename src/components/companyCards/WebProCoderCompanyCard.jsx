@@ -51,13 +51,13 @@ export default function WebProCoderCompanyCard() {
           alt="logo"/>
 
         <img
-          className={`absolute inset-0 w-full h-full opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100 z-0 object-cover
-            ${isExpanded ? "opacity-100" : ""}`}
-          src="res/biotonix-bg.png"
+          className={`absolute inset-0 w-full h-full opacity-0 transition-opacity duration-500 ease-in-out z-0 object-cover
+            ${!isExpanded ? "group-hover:opacity-100" : ""}`}
+          src="res/wpc-bg.png"
           alt="background"/>
 
         <div
-          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-[#043b5a] text-sm font-medium mx-5
+          className={`absolute opacity-0 z-10 left-36 top-1/2 transform -translate-y-1/2 text-white text-sm font-medium mx-5
             ${delayedExpanded ? "duration-500 sm:opacity-100" : "duration-0 absolute opacity-0"}`}>
             <p className="text-justify w-[85%]">
               During my third year of computer science studies at IUT of Limoges, I completed a 16-week internship at <strong>WebProCoder</strong>, 
