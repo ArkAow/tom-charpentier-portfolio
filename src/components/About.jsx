@@ -28,18 +28,22 @@ export default function About() {
             <div className="flex flox-row w-screen lg:pr-0 px-[28%] text-justify">
                 <div className="mt-8 flex flex-col w-full md:w-3/4 items-left relative">
                     <div className="relative z-10">
-                        <p className="mb-2">
-                            Hi, I am Tom Charpentier.<br />
-                            I am a third year computer science student at <em>Poitiers University</em>.
-                        </p>
-                        <p className="mb-2">
-                        I'm passionate about computer science and love exploring new technologies. In my free time, I enjoy playing the piano and guitar, 
-                        which fuels my creativity. I also like cooking and experimenting with new recipes and flavors in the kitchen. 
-                        I really enjoy listening to music and watching movies.
-                        <br /><br />
-                        Like many CS students, I spend a good amount of time gaming. I especially enjoy games that let your imagination run wild, 
-                        but I also appreciate a good challenge from time to time. In general, I'm a patient person and love learning new things. 
-                        I consider myself to be quite creative and resourceful.
+                        <p className="mb-6">
+                        Hi, I am Tom Charpentier.
+                        <br/><br/>
+                        I am a computer science student currently pursuing my first year of a Master's degree at the <em>Poitiers University</em>. 
+                        I'm passionate about computer science and enjoy exploring new technologies, experimenting with ideas, and building things of my own.
+                        <br/><br/>
+                        Outside of programming, I enjoy playing the piano and guitar, as well as listening to a wide variety of music.
+                        Occasionally i also have fun developping video games inspired by random ideas that pop into my head while daydreaming.
+                        I love cooking too, especially experimenting with new recipes and flavors.
+                        <br/><br/>
+                        I'm also a big movie enthusiast. Some of my favorite films include La La Land, Porco Rosso, and Mars Express. 
+                        Like many computer science students, I spend quite a bit of time gaming with friends, 
+                        particularly when it comes to sandbox games that let me unleash my creativity.
+                        <br/><br/>
+                        I'm generally a patient person, naturally curious, and always eager to learn something new. 
+                        I consider myself creative and resourceful, and I enjoy finding my own ways to tackle problems.
                         </p>
                     </div>
                     <img 
@@ -51,8 +55,8 @@ export default function About() {
 
                     <div className="relative z-10">
                         <p className="mb-2 relative">
-                        My diverse interests and passion for creativity drive me to stay curious and adaptable, 
-                        and I'm always excited to take on new challenges, both in tech and beyond.
+                        My diverse interests and passion for creativity keep me curious and open-minded. 
+                        I'm always excited to explore new ideas and take on new challenges, both in tech and beyond.
                         </p>
                     </div>
 
