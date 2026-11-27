@@ -2,8 +2,9 @@ import { BrowserRouter } from "react-router-dom";
 
 import Navbar from "./components/NavBar";
 import Hero from "./components/Hero";
-import About from "./components/About";
 import City from "./components/City";
+import Projects from "./components/Projects";
+import About from "./components/About";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -17,6 +18,7 @@ const App = () => {
           <Hero /> 
           <City />
         </div>  
+        <Projects />
         <About />
         <Experience />
         <Contact />

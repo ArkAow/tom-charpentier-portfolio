@@ -68,3 +68,37 @@ export const logos = [
   { name: "Shopify", url: "logos/shopify.svg" },
   { name: "Arduino", url: "logos/arduino.svg" },
 ];
+
+export const projects = [
+  {
+    id: "proj-1",
+    title: "Example game project",
+    tags: ["ongoing", "video games"],
+    repo: "https://github.com/ArkAow",
+    images: [
+      "placeholder-1.svg",
+      "placeholder-2.svg",
+      "placeholder-3.svg",
+    ],
+    description:
+      "Placeholder desc.",
+  },
+  {
+    id: "proj-2",
+    title: "Example study project",
+    tags: ["study related", "web"],
+    repo: "https://github.com/ArkAow",
+    images: ["placeholder-2.svg"],
+    description:
+      "Placeholder desc.",
+  },
+  {
+    id: "proj-3",
+    title: "Example project without image",
+    tags: ["tool"],
+    repo: "https://github.com/ArkAow",
+    images: [],
+    description:
+      "Placeholder desc.",
+  },
+];
