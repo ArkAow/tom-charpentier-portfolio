@@ -134,7 +134,7 @@ export const projects = [
     title: "Custom Character Mod for a Fighting Game",
     tags: ["ongoing", "video games", "modding", "Godot"],
     repo: "https://github.com/ArkAow/YomiHustle-Mod-Shirohige",
-    images: ["yomi.jpg", "yomi-sprite.png", "yomi-gif.gif"],
+    images: ["yomi.jpg", "yomi-exemple.gif", "yomi-sprite.png"],
     description:
       "Your Only Move Is HUSTLE (YOMI Hustle) is a turn-based fighting game in which players control stick-figure characters by planning their moves frame by frame. I wanted to bring one of my favorite One Piece characters, Whitebeard, into the game as a playable character. It's quite a challenging project, especially for someone with little animation experience like me, but that's part of the fun!",
   },
@@ -143,7 +143,7 @@ export const projects = [
     title: "Pokémon Fan Game with Unique Mechanics",
     tags: ["ongoing", "video games", "Godot"],
     repo: "https://github.com/ArkAow/pokemon-allegiance",
-    images: [],
+    images: ["pa-fight.png", "pa-npc.png"],
     description:
       "One day, I wondered what a mix of Pokémon and Riot Games' Teamfight Tactics might look like. That idea eventually turned into this project! I'm working on a Pokémon fan game that combines elements of both games while introducing its own mechanics. More details to come as development progresses.",
   },
