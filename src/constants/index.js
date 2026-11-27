@@ -52,7 +52,7 @@ export const companies = [
     urlLabel: "iut.unilim.fr",
     description: [
       "During my studies, I worked on various group projects, known as SAEs (Situations d'Apprentissage Évaluées), which were an integral part of my school curriculum.",
-      "Among all the SAEs I participated in, the most significant was a development project in my third year. I am currently working on a course scheduling project for my IUT, where my primary responsibility is to create a detailed course planning desktop application. This project leverages web technologies such as React and Symfony to deliver a functional and user-friendly solution.",
+      "Among all the SAEs I participated in, the most significant was a development project in my third year. I worked on a course scheduling project for my IUT, where my primary responsibility was to create a detailed course planning desktop application. This project leverages web technologies such as React and Symfony to deliver a functional and user-friendly solution.",
       "These experiences have allowed me to strengthen my project management skills, effectively communicate with clients, and consistently deliver solutions that met the requirements of my IUT across all SAEs.",
     ],
   },
