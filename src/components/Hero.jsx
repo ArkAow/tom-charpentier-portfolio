@@ -31,7 +31,7 @@ export default function Hero() {
           </p>
         </div>)}
       
-      <div className="star-parallax-container relative overflow-hidden">
+      <div className="star-parallax-container h-[20vh] sm:h-[100vh] overflow-hidden">
         <div className="w-full flex flex-col items-center justify-center font-bold mt-16 p-6">
           <h1 className="text-4xl">Tom Charpentier</h1>
           <p className="text-lg text-secondary">Third year student in Computer Science</p>

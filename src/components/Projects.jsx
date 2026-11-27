@@ -59,7 +59,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative z-10 w-full bg-primary px-4 pb-8 pt-16 sm:-mt-6 sm:px-10 sm:pt-20">
+      className="relative z-10 w-full bg-primary px-4 pb-8 pt-16 sm:-mt-16 sm:px-10 sm:pt-20">
 
       <div
         className="pointer-events-none absolute inset-x-0 -top-16 hidden h-16 bg-gradient-to-b from-transparent to-primary sm:block"/>

@@ -25,7 +25,7 @@ export default function About() {
                 </span>
             </h1>
 
-            <div className="flex flox-row w-screen lg:pr-0 px-[28%] text-justify">
+            <div className="flex flox-row w-screen lg:pr-0 px-10 text-justify">
                 <div className="mt-8 flex flex-col w-full md:w-3/4 items-left relative">
                     <div className="relative z-10">
                         <p className="mb-6">
